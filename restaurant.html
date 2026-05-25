@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustafa Othman Restaurant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        /* Navigation */
+        nav {
+            background: #333;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            padding: 15px 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #D2691E;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Section Titles */
+        h2 {
+            color: #8B4513;
+            border-bottom: 3px solid #D2691E;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        /* Menu Grid */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        /* Menu Item Card */
+        .menu-item {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #D2691E;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-item h3 {
+            color: #8B4513;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .menu-item .description {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .menu-item .price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+
+        .menu-item .price-value {
+            font-size: 1.5em;
+            color: #D2691E;
+            font-weight: bold;
+        }
+
+        .menu-item .unit {
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h4 {
+            color: #8B4513;
+            margin-bottom: 10px;
+        }
+
+        .contact-item p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Order Button */
+        .order-btn {
+            background: #D2691E;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .order-btn:hover {
+            background: #8B4513;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav li {
+                padding: 10px 15px;
+            }
+
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>🍖 Mustafa Othman 🍖</h1>
+        <p>Premium Quality Meat & Traditional Dishes</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>📋 Our Menu & Catalogue</h2>
+            <div class="menu">
+                <!-- Item 1 -->
+                <div class="menu-item">
+                    <h3>Lamb Liver</h3>
+                    <p class="description">Fresh, premium quality lamb liver prepared daily. Perfect for traditional cooking.</p>
+                    <div class="price">
+                        <span class="price-value">1200</span>
+                        <span class="unit">per kilo</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-item">
+                    <h3>Beef Liver</h3>
+                    <p class="description">High quality beef liver, fresh and tender. Sourced from the finest cattle.</p>
+                    <div class="price">
+                        <span class="price-value">1000</span>
+                        <span class="unit">per kilo</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-item">
+                    <h3>Premium Lamb Meat</h3>
+                    <p class="description">Tender lamb cuts, suitable for grilling, roasting, or stewing.</p>
+                    <div class="price">
+                        <span class="price-value">1500</span>
+                        <span class="unit">per kilo</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="menu-item">
+                    <h3>Beef Steaks</h3>
+                    <p class="description">Juicy, premium beef steaks cut fresh daily. Perfect for grilling.</p>
+                    <div class="price">
+                        <span class="price-value">1300</span>
+                        <span class="unit">per kilo</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="menu-item">
+                    <h3>Chicken Breasts</h3>
+                    <p class="description">Fresh, boneless chicken breasts. Ideal for all your cooking needs.</p>
+                    <div class="price">
+                        <span class="price-value">800</span>
+                        <span class="unit">per kilo</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="menu-item">
+                    <h3>Mixed Kebab</h3>
+                    <p class="description">Delicious mix of marinated meat, ready to grill. Serves 2-3 people.</p>
+                    <div class="price">
+                        <span class="price-value">1200</span>
+                        <span class="unit">per portion</span>
+                    </div>
+                    <button class="order-btn">Add to Order</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Mustafa Othman Restaurant</h2>
+            <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+                <p style="margin-bottom: 15px; line-height: 1.8;">
+                    Welcome to Mustafa Othman, your trusted destination for premium quality meat and traditional dishes. 
+                    With years of experience in the meat business, we pride ourselves on offering the freshest, highest quality products.
+                </p>
+                <p style="margin-bottom: 15px; line-height: 1.8;">
+                    All our products are carefully selected and prepared daily to ensure maximum freshness and quality. 
+                    We source only the best livestock and maintain the highest standards of hygiene and food safety.
+                </p>
+                <p style="line-height: 1.8;">
+                    Whether you're preparing a family meal, a special occasion, or a restaurant order, we have exactly what you need!
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>📞 Contact Us</h2>
+            <div class="contact">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📱 Phone</h4>
+                        <p>+966 XX XXX XXXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 Location</h4>
+                        <p>Your City, Your Country</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>⏰ Hours</h4>
+                        <p>Mon-Sat: 8AM - 8PM<br>Sun: 9AM - 6PM</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>✉️ Email</h4>
+                        <p>order@mustafaothman.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mustafa Othman Restaurant. All rights reserved. | Premium Quality Guaranteed</p>
+    </footer>
+</body>
+</html>
